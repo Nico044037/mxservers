@@ -3,308 +3,204 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10130f">
+  <meta name="theme-color" content="#11140f">
   <title>MXServers | Minecraft Server Hosting</title>
   <meta name="description" content="Minecraft server hosting with AMD Ryzen processors, NVMe SSD storage, DDoS protection and full file access. Plans from $1 per GB RAM.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://mxservers.online/">
   <meta property="og:title" content="MXServers | Minecraft Server Hosting">
-  <meta property="og:description" content="Reliable Minecraft hosting, built around performance and control.">
+  <meta property="og:description" content="Minecraft hosting with the hardware and control to run your world.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mxservers.online/">
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Organization","name":"MXServers","url":"https://mxservers.online"}
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MXServers","url":"https://mxservers.online"}</script>
   <style>
-    :root {
-      color-scheme: dark;
-      --bg: #10130f;
-      --surface: #171c16;
-      --surface-raised: #1d241c;
-      --text: #f3f5ef;
-      --muted: #a6afa1;
-      --line: rgba(235,245,230,.12);
-      --accent: #b7f36b;
-      --accent-ink: #17200e;
-      --content: 1160px;
-      --ease: cubic-bezier(.2,.8,.2,1);
-    }
-    *,*::before,*::after { box-sizing:border-box; }
-    html { scroll-behavior:smooth; scroll-padding-top:92px; }
-    body { margin:0; background:var(--bg); color:var(--text); font-family:"DM Sans",sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased; }
-    body::before { content:""; position:fixed; z-index:-1; inset:0; pointer-events:none; background:radial-gradient(ellipse at 82% 4%,rgba(183,243,107,.10),transparent 34%),radial-gradient(ellipse at 0% 54%,rgba(183,243,107,.045),transparent 30%); }
-    a { color:inherit; }
-    button,a { -webkit-tap-highlight-color:transparent; }
-    button { font:inherit; }
-    .wrap { width:min(calc(100% - 48px),var(--content)); margin-inline:auto; }
-    .site-header { position:sticky; top:0; z-index:20; border-bottom:1px solid var(--line); background:rgba(16,19,15,.88); backdrop-filter:blur(18px); }
-    .nav { min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:28px; }
-    .brand { display:inline-flex; align-items:center; gap:11px; color:var(--text); text-decoration:none; font-size:1.15rem; font-weight:800; letter-spacing:-.055em; }
-    .brand-mark { width:31px; height:31px; display:grid; place-items:center; border-radius:10px; background:var(--accent); color:var(--accent-ink); font-size:.9rem; font-weight:900; letter-spacing:-.08em; }
-    .nav-links { display:flex; align-items:center; gap:30px; }
-    .nav-links a { color:var(--muted); text-decoration:none; font-size:.91rem; font-weight:600; transition:color .22s var(--ease); }
-    .nav-links a:hover { color:var(--text); }
-    .nav-actions { display:flex; align-items:center; gap:12px; }
-    .menu-toggle { display:none; width:42px; height:42px; border:1px solid var(--line); border-radius:12px; background:transparent; color:var(--text); cursor:pointer; }
-    .button { display:inline-flex; min-height:49px; align-items:center; justify-content:center; gap:10px; padding:0 20px; border:1px solid transparent; border-radius:12px; background:var(--accent); color:var(--accent-ink); text-decoration:none; font-weight:800; font-size:.92rem; transition:transform .32s var(--ease),background .25s var(--ease),box-shadow .32s var(--ease); cursor:pointer; }
-    .button:hover { background:#c7ff7c; box-shadow:0 8px 26px rgba(183,243,107,.14); transform:translateY(-2px); }
-    .button:active { transform:scale(.97); }
-    .button.secondary { background:transparent; border-color:var(--line); color:var(--text); }
-    .button.secondary:hover { background:rgba(255,255,255,.06); box-shadow:none; }
-    .hero { padding:112px 0 94px; }
-    .hero-grid { display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:70px; }
-    .eyebrow { display:inline-flex; align-items:center; gap:9px; color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
-    .eyebrow::before { content:""; width:22px; height:1px; background:currentColor; }
-    h1 { max-width:720px; margin:22px 0 20px; font-size:clamp(3.2rem,6.6vw,6.15rem); line-height:.99; letter-spacing:-.085em; font-weight:800; }
-    h1 span { color:var(--accent); }
-    .hero-copy { max-width:570px; color:var(--muted); font-size:1.12rem; line-height:1.8; }
-    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
-    .hero-note { margin-top:26px; color:#879182; font-size:.83rem; }
-    .hero-panel { position:relative; padding:30px; border:1px solid var(--line); border-radius:25px; background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); box-shadow:0 28px 80px rgba(0,0,0,.24); }
-    .panel-top { display:flex; align-items:center; justify-content:space-between; gap:15px; padding-bottom:22px; border-bottom:1px solid var(--line); }
-    .panel-label { color:var(--muted); font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
-    .panel-edition { padding:6px 10px; border-radius:8px; background:rgba(183,243,107,.1); color:var(--accent); font-size:.75rem; font-weight:800; }
-    .panel-title { margin:27px 0 5px; font-size:1.55rem; letter-spacing:-.045em; }
-    .panel-description { margin:0; color:var(--muted); font-size:.91rem; }
-    .spec-list { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:28px; }
-    .spec { padding:17px; border-radius:14px; background:var(--surface); }
-    .spec strong { display:block; font-size:1rem; letter-spacing:-.02em; }
-    .spec span { display:block; margin-top:4px; color:var(--muted); font-size:.78rem; }
-    .panel-bottom { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-top:24px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.82rem; }
-    .panel-bottom strong { color:var(--text); }
-    .section { padding:94px 0; }
-    .section-head { max-width:650px; margin-bottom:42px; }
-    .section-kicker { color:var(--accent); font-size:.76rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
-    h2 { margin:12px 0 13px; font-size:clamp(2rem,4vw,3.2rem); line-height:1.08; letter-spacing:-.07em; }
-    .section-head p,.body-copy { color:var(--muted); font-size:1rem; line-height:1.85; }
-    .feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
-    .feature { min-height:190px; padding:27px; border:1px solid var(--line); border-radius:18px; background:rgba(23,28,22,.72); transition:transform .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease); }
-    .feature:hover { transform:translateY(-4px); border-color:rgba(183,243,107,.34); background:var(--surface-raised); }
-    .feature-number { color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:.12em; }
-    .feature h3 { margin:18px 0 7px; font-size:1.18rem; letter-spacing:-.035em; }
-    .feature p { max-width:460px; margin:0; color:var(--muted); font-size:.92rem; line-height:1.75; }
-    .why-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:80px; align-items:start; }
-    .why-copy { color:var(--muted); line-height:1.9; }
-    .platforms { display:flex; flex-wrap:wrap; gap:9px; margin-top:25px; }
-    .platforms span { padding:8px 12px; border:1px solid var(--line); border-radius:9px; color:#d5ddcf; font-size:.8rem; font-weight:700; }
-    .pricing-wrap { display:grid; grid-template-columns:1fr .8fr; gap:50px; align-items:center; padding:42px; border:1px solid rgba(183,243,107,.22); border-radius:24px; background:linear-gradient(135deg,rgba(183,243,107,.075),rgba(23,28,22,.75) 55%); }
-    .price { display:flex; align-items:baseline; gap:8px; margin:18px 0 4px; }
-    .price strong { font-size:4.7rem; line-height:1; letter-spacing:-.09em; }
-    .price span { color:var(--muted); font-weight:600; }
-    .price-caption { color:var(--muted); font-size:.88rem; }
-    .included { display:grid; grid-template-columns:1fr 1fr; gap:14px 20px; padding:0; margin:0; list-style:none; }
-    .included li { display:flex; align-items:center; gap:10px; color:#dce4d6; font-size:.9rem; }
-    .included li::before { content:""; width:7px; height:7px; flex:none; border-radius:50%; background:var(--accent); }
-    .faq-list { max-width:850px; border-top:1px solid var(--line); }
-    .faq-item { border-bottom:1px solid var(--line); }
-    .faq-question { display:flex; width:100%; align-items:center; justify-content:space-between; gap:20px; padding:23px 0; border:0; background:transparent; color:var(--text); text-align:left; font-size:1.02rem; font-weight:700; cursor:pointer; }
-    .faq-symbol { display:grid; width:29px; height:29px; flex:none; place-items:center; border:1px solid var(--line); border-radius:50%; color:var(--accent); transition:transform .35s var(--ease),background .25s var(--ease); }
-    .faq-item[open] .faq-symbol { transform:rotate(45deg); background:rgba(183,243,107,.08); }
-    .faq-answer { display:grid; grid-template-rows:0fr; transition:grid-template-rows .38s var(--ease); }
-    .faq-item[open] .faq-answer { grid-template-rows:1fr; }
-    .faq-answer-inner { overflow:hidden; }
-    .faq-answer p { max-width:720px; margin:0; padding:0 42px 22px 0; color:var(--muted); line-height:1.8; }
-    .contact { display:flex; align-items:center; justify-content:space-between; gap:35px; padding:38px; border:1px solid var(--line); border-radius:22px; background:var(--surface); }
-    .contact h2 { margin:0 0 9px; font-size:2rem; }
-    .contact p { margin:0; color:var(--muted); }
-    footer { padding:32px 0; border-top:1px solid var(--line); }
-    .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:24px; color:#899384; font-size:.82rem; }
-    .footer-brand { color:var(--text); font-weight:800; letter-spacing:-.04em; }
-    :focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
-    @media (max-width:900px) {
-      .hero-grid { grid-template-columns:1fr; gap:44px; }
-      .hero { padding-top:86px; }
-      .hero-panel { max-width:620px; }
-      .why-grid { grid-template-columns:1fr; gap:22px; }
-      .pricing-wrap { grid-template-columns:1fr; gap:30px; }
-    }
-    @media (max-width:700px) {
-      .wrap { width:min(calc(100% - 36px),var(--content)); }
-      .nav { min-height:68px; }
-      .menu-toggle { display:grid; place-items:center; }
-      .nav-links { position:absolute; top:calc(100% + 1px); left:0; right:0; display:grid; gap:0; padding:8px 18px 16px; border-bottom:1px solid var(--line); background:#10130f; transform:translateY(-8px); opacity:0; visibility:hidden; transition:transform .28s var(--ease),opacity .2s ease,visibility .2s; }
-      .nav-links.is-open { transform:translateY(0); opacity:1; visibility:visible; }
-      .nav-links a { padding:13px 4px; }
-      .nav-actions .button { display:none; }
-      .hero { padding:75px 0 65px; }
-      h1 { font-size:clamp(3rem,14vw,4.7rem); }
-      .hero-copy { font-size:1rem; }
-      .hero-panel { padding:22px; border-radius:19px; }
-      .section { padding:70px 0; }
-      .feature-grid { grid-template-columns:1fr; }
-      .feature { min-height:0; }
-      .pricing-wrap { padding:27px; }
-      .included { grid-template-columns:1fr; }
-      .contact { align-items:flex-start; flex-direction:column; padding:27px; }
-      .footer-inner { align-items:flex-start; flex-direction:column; gap:8px; }
-    }
-    @media (prefers-reduced-motion:reduce) {
-      *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
-    }
+    :root{color-scheme:dark;--bg:#11140f;--panel:#1a1e17;--panel2:#22271e;--ink:#f0f2e9;--muted:#a2a995;--line:#343b2d;--lime:#c3ef79;--lime-ink:#17200d;--width:1180px;--ease:cubic-bezier(.22,.75,.22,1)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:inherit}button{font:inherit}a,button{-webkit-tap-highlight-color:transparent}
+    .wrap{width:min(calc(100% - 52px),var(--width));margin-inline:auto}
+    .topline{height:3px;background:var(--lime)}
+    .header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-size:1.08rem;font-weight:800;letter-spacing:-.06em}
+    .brand-mark{display:grid;place-items:center;width:34px;height:34px;background:var(--lime);color:var(--lime-ink);font-size:1rem;font-weight:800}
+    .links{display:flex;align-items:center;gap:30px}
+    .links a{color:var(--muted);font-size:.87rem;font-weight:700;text-decoration:none;transition:color .2s}
+    .links a:hover{color:var(--ink)}
+    .nav-cta{font-size:.86rem;font-weight:800;text-decoration:none;border-bottom:1px solid var(--lime);padding:8px 0}
+    .menu{display:none;width:42px;height:42px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:15px;min-height:50px;padding:0 20px;background:var(--lime);color:var(--lime-ink);font-size:.88rem;font-weight:800;text-decoration:none;border:1px solid var(--lime);transition:transform .28s var(--ease),background .2s}
+    .button:hover{background:#d2f99a;transform:translateY(-2px)}
+    .button:active{transform:scale(.97)}
+    .button.secondary{background:transparent;color:var(--ink);border-color:#59614c}
+    .button.secondary:hover{background:var(--panel)}
+    .mono,.kicker,.index,.meta{font-family:"IBM Plex Mono",monospace}
+    .hero{padding:105px 0 90px}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);gap:80px;align-items:center}
+    .kicker{display:flex;align-items:center;gap:12px;color:var(--lime);font-size:.73rem;letter-spacing:.13em;text-transform:uppercase}
+    .kicker:before{content:"";width:28px;height:1px;background:var(--lime)}
+    h1{max-width:760px;margin:25px 0 22px;font-size:clamp(3.5rem,7.2vw,6.8rem);line-height:.98;letter-spacing:-.09em;font-weight:800}
+    h1 span{display:block;color:var(--lime)}
+    .lead{max-width:570px;color:#b8c0ad;font-size:1.08rem;line-height:1.85}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .hero-foot{display:flex;align-items:center;gap:12px;margin-top:34px;color:var(--muted);font-size:.78rem}
+    .status-dot{width:7px;height:7px;background:var(--lime);border-radius:50%}
+    .system{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:25px 0}
+    .system-head{display:flex;justify-content:space-between;gap:15px;align-items:center;padding-bottom:22px}
+    .system-head strong{font-size:.83rem;letter-spacing:.02em}
+    .system-head span{font: .7rem "IBM Plex Mono",monospace;color:var(--muted)}
+    .system-grid{display:grid;grid-template-columns:1fr 1fr}
+    .system-item{padding:20px 16px 18px 0;border-top:1px solid var(--line)}
+    .system-item:nth-child(odd){margin-right:20px}
+    .system-item strong{display:block;font-size:1.02rem;letter-spacing:-.03em}
+    .system-item small{display:block;margin-top:5px;color:var(--muted);font-size:.77rem}
+    .system-price{display:flex;align-items:baseline;gap:8px;margin-top:23px;padding-top:18px;border-top:1px solid var(--line)}
+    .system-price b{font-size:1.6rem;letter-spacing:-.06em}
+    .system-price span{font-size:.78rem;color:var(--muted)}
+    .section{padding:96px 0}
+    .section-top{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:start;margin-bottom:42px}
+    .index{color:var(--lime);font-size:.72rem;letter-spacing:.12em}
+    h2{margin:0;font-size:clamp(2.2rem,4.7vw,4.1rem);line-height:1.04;letter-spacing:-.075em}
+    .section-intro{max-width:550px;margin:8px 0 0;color:var(--muted);font-size:.96rem;line-height:1.85}
+    .feature-list{border-top:1px solid var(--line)}
+    .feature{display:grid;grid-template-columns:70px minmax(190px,.75fr) 1.25fr;gap:24px;align-items:center;padding:25px 0;border-bottom:1px solid var(--line);transition:padding .25s var(--ease)}
+    .feature:hover{padding-left:9px;padding-right:9px}
+    .feature .num{font: .76rem "IBM Plex Mono",monospace;color:var(--lime)}
+    .feature h3{margin:0;font-size:1.08rem;letter-spacing:-.04em}
+    .feature p{max-width:510px;margin:0;color:var(--muted);font-size:.87rem;line-height:1.75}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:start}
+    .about-copy{max-width:650px;color:var(--muted);font-size:1rem;line-height:1.95}
+    .software{display:flex;flex-wrap:wrap;gap:0;margin-top:28px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .software span{padding:10px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font: .75rem "IBM Plex Mono",monospace;color:#d9dfcf}
+    .pricing{display:grid;grid-template-columns:.9fr 1.1fr;border:1px solid var(--line)}
+    .price-main{padding:38px;border-right:1px solid var(--line)}
+    .price-label{font: .72rem "IBM Plex Mono",monospace;color:var(--lime);letter-spacing:.1em;text-transform:uppercase}
+    .price{display:flex;align-items:baseline;gap:10px;margin:20px 0 5px}
+    .price strong{font-size:5.4rem;line-height:1;letter-spacing:-.1em}
+    .price span{color:var(--muted);font-size:.9rem}
+    .price-main p{margin:0 0 28px;color:var(--muted);font-size:.86rem}
+    .included{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:24px 32px;margin:0;list-style:none}
+    .included li{display:flex;align-items:center;gap:11px;padding:15px 8px;border-bottom:1px solid var(--line);font-size:.85rem}
+    .included li:before{content:"+";color:var(--lime);font:1rem "IBM Plex Mono",monospace}
+    .faq{max-width:850px;border-top:1px solid var(--line)}
+    .faq details{border-bottom:1px solid var(--line)}
+    .faq summary{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;list-style:none;font-weight:700;font-size:.96rem}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:after{content:"+";color:var(--lime);font:1.2rem "IBM Plex Mono",monospace;transition:transform .3s var(--ease)}
+    .faq details[open] summary:after{transform:rotate(45deg)}
+    .answer{max-width:700px;padding:0 35px 20px 0;color:var(--muted);font-size:.88rem;line-height:1.8}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:38px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .contact h2{font-size:clamp(2rem,4vw,3.2rem)}
+    .contact p{margin:12px 0 0;color:var(--muted);font-size:.9rem}
+    footer{padding:28px 0}
+    .footer{display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--muted);font-size:.76rem}
+    .footer strong{color:var(--ink);letter-spacing:-.04em}
+    :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:48px}.system{max-width:620px}.section-top{grid-template-columns:1fr;gap:18px}.about{grid-template-columns:1fr;gap:20px}.pricing{grid-template-columns:1fr}.price-main{border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:650px){.wrap{width:min(calc(100% - 36px),var(--width))}.nav{height:66px}.menu{display:grid;place-items:center}.links{position:absolute;top:66px;left:0;right:0;display:grid;gap:0;padding:8px 18px 16px;background:var(--bg);border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-7px);transition:opacity .2s,transform .25s var(--ease),visibility .2s}.links.open{opacity:1;visibility:visible;transform:translateY(0)}.links a{padding:12px 0}.nav-cta{display:none}.hero{padding:76px 0 65px}h1{font-size:clamp(3.25rem,15vw,5rem)}.lead{font-size:.98rem}.section{padding:72px 0}.feature{grid-template-columns:42px 1fr;gap:10px;padding:21px 0}.feature p{grid-column:2}.included{grid-template-columns:1fr;padding:15px 24px}.price-main{padding:28px}.price strong{font-size:4.7rem}.contact{align-items:flex-start;flex-direction:column;padding:28px 0}.footer{align-items:flex-start;flex-direction:column;gap:7px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
   </style>
 </head>
 <body>
-  <header class="site-header">
+  <div class="topline"></div>
+  <header class="header">
     <div class="wrap nav">
       <a class="brand" href="#" aria-label="MXServers home"><span class="brand-mark">M</span><span>MXServers</span></a>
-      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#about">About</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+      <nav class="links" id="navigation" aria-label="Main navigation">
+        <a href="#features">Infrastructure</a><a href="#about">Compatibility</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
       </nav>
-      <div class="nav-actions">
-        <a class="button" href="#contact">Get started <span aria-hidden="true">→</span></a>
-        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span></button>
-      </div>
+      <a class="nav-cta" href="#contact">Talk to our team ↗</a>
+      <button class="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">☰</button>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">Minecraft server hosting</div>
-          <h1>Your world.<br><span>Your rules.</span></h1>
-          <p class="hero-copy">A straightforward home for your Minecraft server. Get the performance, protection and file access you need to build a community that lasts.</p>
-          <div class="hero-actions">
-            <a class="button" href="#pricing">Explore hosting <span aria-hidden="true">→</span></a>
-            <a class="button secondary" href="#features">See what is included</a>
-          </div>
-          <p class="hero-note">Java and Bedrock support · Full server file access</p>
+          <div class="kicker">Minecraft hosting / MXServers</div>
+          <h1>Make room<br>for your <span>world.</span></h1>
+          <p class="lead">A dependable place to run your Minecraft server. Straightforward resources, the tools to manage your setup, and room for your community to grow.</p>
+          <div class="actions"><a class="button" href="#pricing">View hosting plans <span aria-hidden="true">↗</span></a><a class="button secondary" href="#features">Explore the hardware</a></div>
+          <div class="hero-foot"><span class="status-dot"></span><span>Java and Bedrock server support</span></div>
         </div>
-        <aside class="hero-panel" aria-label="MXServers hosting overview">
-          <div class="panel-top"><span class="panel-label">The MXServers setup</span><span class="panel-edition">JAVA + BEDROCK</span></div>
-          <h2 class="panel-title">Made for multiplayer.</h2>
-          <p class="panel-description">The essentials for running your server, without getting in your way.</p>
-          <div class="spec-list">
-            <div class="spec"><strong>AMD Ryzen</strong><span>High clock-speed CPUs</span></div>
-            <div class="spec"><strong>NVMe SSD</strong><span>Fast storage</span></div>
-            <div class="spec"><strong>DDoS</strong><span>Network protection</span></div>
-            <div class="spec"><strong>Full access</strong><span>Files, plugins and worlds</span></div>
+        <aside class="system" aria-label="Hosting specifications">
+          <div class="system-head"><strong>HOSTING SPECIFICATION</strong><span>MX / 001</span></div>
+          <div class="system-grid">
+            <div class="system-item"><strong>AMD Ryzen</strong><small>High clock-speed CPUs</small></div>
+            <div class="system-item"><strong>NVMe SSD</strong><small>Fast server storage</small></div>
+            <div class="system-item"><strong>DDoS filtering</strong><small>Network protection</small></div>
+            <div class="system-item"><strong>Full access</strong><small>Files, plugins and worlds</small></div>
           </div>
-          <div class="panel-bottom"><span>Hosting plans from</span><strong>$1 / GB RAM</strong></div>
+          <div class="system-price"><b>$1</b><span>per GB RAM / starting price</span></div>
         </aside>
       </div>
     </section>
-
     <section class="section" id="features">
       <div class="wrap">
-        <div class="section-head">
-          <div class="section-kicker">What you get</div>
-          <h2>Everything your server needs.</h2>
-          <p>Keep your setup simple. MXServers brings together the hardware and tools needed to manage your Minecraft world.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature"><div class="feature-number">01 / DEPLOYMENT</div><h3>Quick setup</h3><p>Get your Minecraft server deployed and spend less time waiting to play.</p></article>
-          <article class="feature"><div class="feature-number">02 / PROCESSING</div><h3>AMD Ryzen CPUs</h3><p>High clock-speed processors built to handle demanding server workloads.</p></article>
-          <article class="feature"><div class="feature-number">03 / STORAGE</div><h3>NVMe SSD storage</h3><p>Fast storage for your worlds, server files and day-to-day operations.</p></article>
-          <article class="feature"><div class="feature-number">04 / NETWORK</div><h3>DDoS protection</h3><p>Network-level protection is included to help keep your server reachable.</p></article>
-          <article class="feature"><div class="feature-number">05 / CONTROL</div><h3>Full file access</h3><p>Manage plugins, mods, configuration files and worlds with FTP or the file manager.</p></article>
-          <article class="feature"><div class="feature-number">06 / LOCATIONS</div><h3>Multiple locations</h3><p>Choose from available hosting locations to better serve your player community.</p></article>
+        <div class="section-top"><div class="index">01 / INFRASTRUCTURE</div><div><h2>The essentials.<br>Nothing in your way.</h2><p class="section-intro">The hardware and access you need to run a Minecraft server, without dressing up basic hosting as something complicated.</p></div></div>
+        <div class="feature-list">
+          <article class="feature"><span class="num">01</span><h3>Quick deployment</h3><p>Get your server set up and spend less time waiting to play.</p></article>
+          <article class="feature"><span class="num">02</span><h3>AMD Ryzen CPUs</h3><p>High clock-speed processors for demanding Minecraft server workloads.</p></article>
+          <article class="feature"><span class="num">03</span><h3>NVMe storage</h3><p>Fast storage for worlds, server files and everyday operations.</p></article>
+          <article class="feature"><span class="num">04</span><h3>DDoS protection</h3><p>Network-level protection is included to help keep your server reachable.</p></article>
+          <article class="feature"><span class="num">05</span><h3>Full file access</h3><p>Manage plugins, mods, configuration files and worlds through FTP or the file manager.</p></article>
+          <article class="feature"><span class="num">06</span><h3>Multiple locations</h3><p>Choose from available hosting locations to better serve your players.</p></article>
         </div>
       </div>
     </section>
-
     <section class="section" id="about">
-      <div class="wrap why-grid">
-        <div>
-          <div class="section-kicker">Built for your community</div>
-          <h2>More control.<br>Less hassle.</h2>
-        </div>
-        <div>
-          <p class="why-copy">Whether you are starting a small survival world or managing a larger community, your hosting should make server management feel straightforward. MXServers gives you direct access to your files and supports the server software you already use.</p>
-          <div class="platforms" aria-label="Supported server software"><span>Paper</span><span>Spigot</span><span>Bukkit</span><span>Purpur</span><span>Fabric</span><span>Forge</span></div>
-        </div>
+      <div class="wrap about">
+        <div><div class="index">02 / COMPATIBILITY</div><h2>Bring your<br>own setup.</h2></div>
+        <div><p class="about-copy">Running a familiar Paper server, building a modded world, or moving an existing map? MXServers gives you direct access to your server files and supports the server software you already use.</p><div class="software" aria-label="Supported server software"><span>Paper</span><span>Spigot</span><span>Bukkit</span><span>Purpur</span><span>Fabric</span><span>Forge</span></div></div>
       </div>
     </section>
-
     <section class="section" id="pricing">
       <div class="wrap">
-        <div class="section-head">
-          <div class="section-kicker">Simple pricing</div>
-          <h2>Start with what you need.</h2>
-          <p>Choose a plan that fits your server today. You can focus on your players and your world.</p>
-        </div>
-        <div class="pricing-wrap">
-          <div>
-            <div class="section-kicker">Starter hosting</div>
-            <div class="price"><strong>$1</strong><span>/ GB RAM</span></div>
-            <p class="price-caption">A simple starting point for your Minecraft server.</p>
-            <a class="button" href="#contact">Get started <span aria-hidden="true">→</span></a>
-          </div>
-          <ul class="included">
-            <li>Unlimited player slots</li>
-            <li>NVMe SSD storage</li>
-            <li>AMD Ryzen CPU</li>
-            <li>DDoS protection</li>
-            <li>FTP and file access</li>
-            <li>24/7 support</li>
-          </ul>
+        <div class="section-top"><div class="index">03 / PRICING</div><div><h2>Clear pricing.<br>Start where you are.</h2><p class="section-intro">A simple starting price for your Minecraft server. Choose the resources that fit your player count and workload.</p></div></div>
+        <div class="pricing">
+          <div class="price-main"><div class="price-label">Starter hosting</div><div class="price"><strong>$1</strong><span>/ GB RAM</span></div><p>Starting price for Minecraft hosting.</p><a class="button" href="#contact">Get started <span aria-hidden="true">↗</span></a></div>
+          <ul class="included"><li>Unlimited player slots</li><li>NVMe SSD storage</li><li>AMD Ryzen CPU</li><li>DDoS protection</li><li>FTP and file access</li><li>24/7 support</li></ul>
         </div>
       </div>
     </section>
-
     <section class="section" id="faq">
       <div class="wrap">
-        <div class="section-head">
-          <div class="section-kicker">Questions</div>
-          <h2>Good to know.</h2>
-          <p>Some quick answers before you get started.</p>
-        </div>
-        <div class="faq-list">
-          <details class="faq-item"><summary class="faq-question">Can I use plugins? <span class="faq-symbol" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Yes. Paper, Spigot, Bukkit and Purpur are supported, so you can run the plugin setup your community needs.</p></div></div></details>
-          <details class="faq-item"><summary class="faq-question">Can I install mods? <span class="faq-symbol" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Yes. Fabric and Forge are supported for modded Minecraft servers.</p></div></div></details>
-          <details class="faq-item"><summary class="faq-question">Is DDoS protection included? <span class="faq-symbol" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Yes. DDoS protection is included with every server.</p></div></div></details>
-          <details class="faq-item"><summary class="faq-question">Can I upload an existing world? <span class="faq-symbol" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner"><p>Yes. You can upload your world using FTP or the file manager.</p></div></div></details>
+        <div class="section-top"><div class="index">04 / SUPPORT</div><div><h2>Before you<br>get started.</h2><p class="section-intro">A few practical answers about running your server on MXServers.</p></div></div>
+        <div class="faq">
+          <details><summary>Can I use plugins?</summary><div class="answer">Yes. Paper, Spigot, Bukkit and Purpur are supported, so you can run the plugin setup your community needs.</div></details>
+          <details><summary>Can I install mods?</summary><div class="answer">Yes. Fabric and Forge are supported for modded Minecraft servers.</div></details>
+          <details><summary>Is DDoS protection included?</summary><div class="answer">Yes. DDoS protection is included with every server.</div></details>
+          <details><summary>Can I upload an existing world?</summary><div class="answer">Yes. You can upload your world using FTP or the file manager.</div></details>
         </div>
       </div>
     </section>
-
     <section class="section" id="contact">
-      <div class="wrap">
-        <div class="contact">
-          <div><h2>Ready to build your world?</h2><p>Talk to MXServers and take the next step for your Minecraft community.</p></div>
-          <a class="button" href="https://discord.com/" target="_blank" rel="noopener noreferrer">Contact on Discord <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
+      <div class="wrap contact"><div><div class="index">05 / NEXT STEP</div><h2>Have a server in mind?</h2><p>Get in touch with MXServers to discuss your hosting setup.</p></div><a class="button" href="https://discord.com/" target="_blank" rel="noopener noreferrer">Contact on Discord <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
-
-  <footer>
-    <div class="wrap footer-inner">
-      <span class="footer-brand">MXServers</span>
-      <span>Minecraft server hosting.</span>
-      <span>Copyright 2026 MXServers. All rights reserved.</span>
-    </div>
-  </footer>
-
+  <footer><div class="wrap footer"><strong>MXServers</strong><span>Minecraft server hosting.</span><span>© 2026 MXServers. All rights reserved.</span></div></footer>
   <script>
-    const menuButton = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector("#primary-navigation");
-    menuButton.addEventListener("click", () => {
-      const open = menuButton.getAttribute("aria-expanded") !== "true";
-      menuButton.setAttribute("aria-expanded", String(open));
-      menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-      navigation.classList.toggle("is-open", open);
+    const menuButton=document.querySelector(".menu");
+    const navigation=document.querySelector("#navigation");
+    menuButton.addEventListener("click",()=>{
+      const open=menuButton.getAttribute("aria-expanded")!=="true";
+      menuButton.setAttribute("aria-expanded",String(open));
+      menuButton.setAttribute("aria-label",open?"Close navigation":"Open navigation");
+      navigation.classList.toggle("open",open);
     });
-    navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-      navigation.classList.remove("is-open");
-      menuButton.setAttribute("aria-expanded", "false");
-      menuButton.setAttribute("aria-label", "Open navigation");
+    navigation.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+      navigation.classList.remove("open");
+      menuButton.setAttribute("aria-expanded","false");
+      menuButton.setAttribute("aria-label","Open navigation");
     }));
-    document.querySelectorAll(".faq-item").forEach(item => {
-      item.addEventListener("toggle", () => {
-        if (!item.open) return;
-        document.querySelectorAll(".faq-item[open]").forEach(other => {
-          if (other !== item) other.open = false;
-        });
-      });
-    });
+    document.querySelectorAll(".faq details").forEach(item=>item.addEventListener("toggle",()=>{
+      if(item.open)document.querySelectorAll(".faq details[open]").forEach(other=>{if(other!==item)other.open=false});
+    }));
   </script>
 </body>
 </html>
